@@ -1,0 +1,20 @@
+{
+  "name": "microservicio-inventario-articulos",
+  "version": "1.0.0",
+  "description": "Microservicio especializado en la gestión completa de inventario y catálogo de artículos",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["microservicio", "inventario", "productos", "mongodb", "express", "rest-api"],
+  "author": "Juan Pablo Velez Mesa <velezmesa6555@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2"
+  }
+}

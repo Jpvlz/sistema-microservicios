@@ -1,0 +1,23 @@
+{
+  "name": "microservicio-gestion-usuarios",
+  "version": "1.0.0",
+  "description": "Microservicio para administración de usuarios y consulta de historial de transacciones",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["microservicio", "usuarios", "mongodb", "mysql", "sequelize", "mongoose", "api-integration"],
+  "author": "Juan Pablo Velez Mesa <velezmesa6555@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2",
+    "mysql2": "^3.14.5",
+    "sequelize": "^6.37.7"
+  }
+}

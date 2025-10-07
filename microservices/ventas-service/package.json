@@ -1,0 +1,21 @@
+{
+  "name": "microservicio-transacciones-ventas",
+  "version": "1.0.0",
+  "description": "Microservicio especializado en el procesamiento y gestión de transacciones comerciales",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["microservicio", "ventas", "transacciones", "mysql", "sequelize", "comercio"],
+  "author": "Juan Pablo Velez Mesa <velezmesa6555@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.5",
+    "sequelize": "^6.37.7"
+  }
+}
